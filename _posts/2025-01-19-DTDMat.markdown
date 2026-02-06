@@ -5,7 +5,7 @@ date:   2025-01-19 22:21:59 +00:00
 image: /images/DTDMat.png
 categories: research
 author: "Pengfei Zhu"
-authors: "Mufan Chen, Yanxiang Wang, Detao Hu, <strong>Pengfei zhu</strong>, Jie Guo, Yanwen Guo"
+authors: "Mufan Chen, Yanxiang Wang, Detao Hu, <strong>Pengfei zhu</strong>, Jie Guo†, Yanwen Guo"
 venue: "Proceedings of the 19th ACM SIGGRAPH International Conference on Virtual-Reality Continuum and its Applications in Industry"
 paper: https://dl.acm.org/doi/epdf/10.1145/3703619.3706053
 ---
