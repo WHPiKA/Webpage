@@ -7,6 +7,6 @@ categories: research
 author: "Pengfei Zhu"
 authors: "Mufan Chen, Yanxiang Wang, Detao Hu, <strong>Pengfei zhu</strong>, Jie Guo†, Yanwen Guo"
 venue: "Proceedings of the 19th ACM SIGGRAPH International Conference on Virtual-Reality Continuum and its Applications in Industry"
-pdf: https://dl.acm.org/doi/pdf/10.1145/3703619.3706053
+paper: https://dl.acm.org/doi/abs/10.1145/3703619.3706053
 ---
 We design an automatic annotation tool to generate full descriptions to solve material datasets lacking essential text information challenge. This tool can extract six aspect tags from BRDF maps: intrinsic type, texture, color, roughness, lightness, and other relevant attributes.

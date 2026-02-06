@@ -7,6 +7,6 @@ categories: research
 author: "Pengfei Zhu"
 authors: "<strong>Pengfei zhu</strong>, Jie Guo†, Yifan Liu, Qi Sun, Yanxiang Wang, Keheng Xu, Ligang Liu, Yanwen Guo†"
 venue: "SIGGRAPH Conference Papers '25"
-pdf: https://dl.acm.org/doi/pdf/10.1145/3721238.3730718
+paper: https://dl.acm.org/doi/10.1145/3721238.3730718
 ---
 To determine the best sampling set for each material while ensuring minimal capture costs, we introduce an appearance-aware adaptive sampling method in this paper. We model the sampling process as a sequential decision-making problem, and employ a deep reinforcement learning (DRL) framework to solve it.
