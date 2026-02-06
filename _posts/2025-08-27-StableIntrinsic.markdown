@@ -7,6 +7,6 @@ categories: research
 author: "Pengfei Zhu"
 authors: "Xiuchao Wu*, <strong>Pengfei Zhu*</strong>, Jiangjing Lyu‡, Xinguo Liu, Jie Guo, Yanwen Guo, Weiwei Xu, Chengfei Lyu†"
 venue: "arXiv"
-arxiv: https://arxiv.org/abs/2508.19789
+pdf: https://arxiv.org/pdf/2508.19789
 ---
 To address the overly-smoothing problem in one-step diffusion, StableIntrinsic applies losses in pixel space, with each loss designed based on the properties of the material. Additionally, StableIntrinsic introduces a Detail Injection Network (DIN) to eliminate the detail loss caused by VAE encoding, while further enhancing the sharpness of material prediction results.
