@@ -1,0 +1,12 @@
+---
+layout: post
+title:  "DTDMat: A Comprehensive SVBRDF Dataset with Detailed Text Descriptions"
+date:   2025-01-19 22:21:59 +00:00
+image: /images/DTDMat.png
+categories: research
+author: "Pengfei Zhu"
+authors: "Mufan Chen, Yanxiang Wang, Detao Hu, <strong>Pengfei zhu</strong>, Jie Guo, Yanwen Guo"
+venue: "Proceedings of the 19th ACM SIGGRAPH International Conference on Virtual-Reality Continuum and its Applications in Industry"
+paper: https://dl.acm.org/doi/epdf/10.1145/3703619.3706053
+---
+We design an automatic annotation tool to generate full descriptions to solve material datasets lacking essential text information challenge. This tool can extract six aspect tags from BRDF maps: intrinsic type, texture, color, roughness, lightness, and other relevant attributes.

@@ -1,0 +1,12 @@
+---
+layout: post
+title:  "Appearance-aware Multi-view SVBRDF Reconstruction via Deep Reinforcement Learning"
+date:   2025-07-27 22:21:59 +00:00
+image: /images/automatrecon.png
+categories: research
+author: "Pengfei Zhu"
+authors: "<strong>Pengfei zhu</strong>, Jie Guo†, Yifan Liu, Qi Sun, Yanxiang Wang, Keheng Xu, Ligang Liu, Yanwen Guo†"
+venue: "SIGGRAPH Conference Papers '25"
+paper: pdfs/Auto-mat-recon.pdf
+---
+To determine the best sampling set for each material while ensuring minimal capture costs, we introduce an appearance-aware adaptive sampling method in this paper. We model the sampling process as a sequential decision-making problem, and employ a deep reinforcement learning (DRL) framework to solve it.
