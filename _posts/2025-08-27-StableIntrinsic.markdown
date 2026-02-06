@@ -5,7 +5,7 @@ date:   2025-07-27 22:21:59 +00:00
 image: /images/stableintrinsic.png
 categories: research
 author: "Pengfei Zhu"
-authors: "Xiuchao Wu*, <strong>Pengfei Zhu*</strong>, Jiangjing Lyu, Xinguo Liu, Jie Guo, Yanwen Guo, Weiwei Xu, Chengfei Lyu†"
+authors: "Xiuchao Wu*, <strong>Pengfei Zhu*</strong>, Jiangjing Lyu‡, Xinguo Liu, Jie Guo, Yanwen Guo, Weiwei Xu, Chengfei Lyu†"
 venue: "arXiv"
 arxiv: https://arxiv.org/abs/2508.19789
 ---
