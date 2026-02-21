@@ -6,7 +6,7 @@ image: /images/MatMart.png
 categories: research
 author: "Pengfei Zhu"
 authors: "Xiuchao Wu*, <strong>Pengfei Zhu*</strong>, Jiangjing Lyu‡, Xinguo Liu, Jie Guo, Yanwen Guo, Weiwei Xu, Chengfei Lyu†"
-venue: "arXiv"
+venue: "IEEE/CVF Conference on Computer Vision and Pattern Recognition"
 paper: https://arxiv.org/abs/2511.18900
 ---
 MatMart adopts a two-stage reconstruction, starting with accurate material prediction from inputs and followed by prior-guided material generation for unobserved views, yielding high-fidelity results. MatMart achieves both material prediction and generation capabilities through end-to-end optimization of a single diffusion model, without relying on additional pre-trained models, thereby exhibiting enhanced stability across various types of objects.
