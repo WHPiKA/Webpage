@@ -7,7 +7,7 @@ image_alt: "TriRender pipeline showing how a triangle mesh is encoded and decode
 image_link_label: pipeline
 categories: research
 author: "Pengfei Zhu"
-authors: "<strong>Pengfei Zhu*</strong>, Yifan Liu*, Maode Shi, Jie Guo, Yanwen Guo+, Chao Li+"
+authors: "<strong>Pengfei Zhu*</strong>, Yifan Liu*, Maode Shi, Jie Guo, Yanwen Guo†, Chao Li†"
 venue: "International Conference on Learning Representations (ICLR)"
 publication_year: 2027
 paper: https://openreview.net/forum?id=OgcFbxj8Ko
