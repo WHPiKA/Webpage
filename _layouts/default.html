@@ -18,7 +18,7 @@
   <meta name="author" content="{{ site.name }}" />
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
-  <link rel="stylesheet" type="text/css" href="{{ site.baseurl }}/style.css" />
+  <link rel="stylesheet" type="text/css" href="{{ site.baseurl }}/style.css?v={{ site.time | date: '%s' }}" />
   <link rel="canonical" href="{{ page.url | replace:'index.html','' | prepend: site.baseurl | prepend: site.url }}">
   <link href="https://fonts.googleapis.com/css?family=Lato:400,700,400italic,700italic" rel="stylesheet" type="text/css">
 
@@ -59,27 +59,30 @@
             <td style="padding:2.5%;width:100%;vertical-align:middle">
               <h2>Research</h2>
               <p>
-                My research focuses on material reconstruction and generation.
+                My research focuses on material reconstruction, material generation, and neural rendering.
               </p>
             </td>
           </tr>
         </table>
-        <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
+        <table class="publications" style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
 
           {% for post in site.posts %}
           {% for cat in post.categories %}
           {% if cat == 'research' %}
           <tr>
-            <td style="padding:1%;width:40%;vertical-align:middle;min-width:120px">
-              <img src="/tn{{post.image}}" alt="project image" style="width:auto; height:auto; max-width:100%;" />
+            <td class="teaser">
+              {% if post.image_link_label %}<a href="{{ site.baseurl }}{{ post.image }}" title="View full-size image">{% endif %}
+              <img src="{{ site.baseurl }}/tn{{ post.image }}" alt="{{ post.image_alt | default: post.title | escape }}" />
+              {% if post.image_link_label %}</a>{% endif %}
             </td>
-            <td style="padding:2.5%;width:60%;vertical-align:middle">
+            <td>
               <h3>{{post.title}}</h3>
               <br>
               {{post.authors}}
 
               <br>
-              <em>{{post.venue}}</em>, {{ post.date | date: "%Y" }}
+              {% assign post_year = post.date | date: "%Y" %}
+              <em>{{ post.venue }}</em>, {{ post.publication_year | default: post_year }}
               <br>
               {% if post.paper %}
               <a href="{{post.paper}}">paper</a> /
@@ -101,6 +104,9 @@
               {% endif %}
               {% if post.youtube %}
               <a href="{{post.youtube}}">youtube</a> /
+              {% endif %}
+              {% if post.image_link_label %}
+              <a href="{{ site.baseurl }}{{ post.image }}">{{ post.image_link_label | escape }}</a>
               {% endif %}
               <p></p>
               {{ post.excerpt }}

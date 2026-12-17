@@ -74,6 +74,38 @@ h1 {
 
 }
 
+.publications td {
+  width: 60%;
+  padding: 2.5%;
+  vertical-align: middle;
+}
+
+.publications .teaser {
+  width: 40%;
+  padding: 1%;
+}
+
+.publications img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+@media (max-width: 600px) {
+  .publications, .publications tbody, .publications tr, .publications td {
+    display: block;
+  }
+
+  .publications td, .publications .teaser {
+    width: auto;
+    padding: 2.5%;
+  }
+
+  .publications tr {
+    margin-bottom: 1rem;
+  }
+}
+
 .one {
   width: 160px;
   height: 160px;
