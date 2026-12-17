@@ -74,6 +74,53 @@ h1 {
 
 }
 
+.research-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.selected-key {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: #685c44;
+  font-size: 13px;
+}
+
+.selected-key::before {
+  content: "";
+  width: 32px;
+  height: 13px;
+  border-radius: 3px;
+}
+
+.publications {
+  width: 100%;
+  border-spacing: 0 10px;
+}
+
+.selected-key::before,
+.publications .selected {
+  background: linear-gradient(105deg, #ffefbf, #fff6dd 46%, #fffdf8);
+}
+
+.publications .selected {
+  clip-path: inset(0 round 12px);
+}
+
+.publications .selected a {
+  color: #146bbf;
+}
+
+.publications .selected a:focus,
+.publications .selected a:hover {
+  color: #965009;
+  text-decoration: underline;
+}
+
 .publications td {
   width: 60%;
   padding: 2.5%;

@@ -58,19 +58,23 @@
         <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
           <tr>
             <td style="padding:2.5%;width:100%;vertical-align:middle">
-              <h2>Research</h2>
+              <div class="research-heading">
+                <h2>Research</h2>
+                {% assign selected_posts = site.posts | where: "selected", true %}
+                {% if selected_posts.size > 0 %}<span class="selected-key">Selected work</span>{% endif %}
+              </div>
               <p>
                 My research focuses on material reconstruction, material generation, and neural rendering.
               </p>
             </td>
           </tr>
         </table>
-        <table class="publications" style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
+        <table class="publications">
 
           {% for post in site.posts %}
           {% for cat in post.categories %}
           {% if cat == 'research' %}
-          <tr>
+          <tr{% if post.selected %} class="selected" aria-label="Selected work"{% endif %}>
             <td class="teaser">
               {% if post.image_link_label %}<a href="{{ site.baseurl }}{{ post.image }}" title="View full-size image">{% endif %}
               <img src="{{ site.baseurl }}/tn{{ post.image }}" alt="{{ post.image_alt | default: post.title | escape }}" />

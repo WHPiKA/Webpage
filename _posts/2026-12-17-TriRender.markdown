@@ -6,6 +6,7 @@ image: /images/TriRender.png
 image_alt: "TriRender pipeline showing how a triangle mesh is encoded and decoded into a view of a teapot"
 image_link_label: pipeline
 categories: research
+selected: true
 author: "Pengfei Zhu"
 authors: "<strong>Pengfei Zhu*</strong>, Yifan Liu*, Maode Shi, Jie Guo, Yanwen Guo†, Chao Li†"
 venue: "International Conference on Learning Representations (ICLR)"

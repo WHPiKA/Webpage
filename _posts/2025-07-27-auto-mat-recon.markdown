@@ -4,6 +4,7 @@ title:  "Appearance-aware Multi-view SVBRDF Reconstruction via Deep Reinforcemen
 date:   2025-07-27 22:21:59 +00:00
 image: /images/automatrecon.png
 categories: research
+selected: true
 author: "Pengfei Zhu"
 authors: "<strong>Pengfei zhu</strong>, Jie Guo†, Yifan Liu, Qi Sun, Yanxiang Wang, Keheng Xu, Ligang Liu, Yanwen Guo†"
 venue: "SIGGRAPH Conference Papers"

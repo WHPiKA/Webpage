@@ -4,9 +4,10 @@ title:  "MatMart: Material Reconstruction of 3D Objects via Diffusion"
 date:   2026-01-01 22:21:59 +00:00
 image: /images/MatMart.png
 categories: research
+selected: true
 author: "Pengfei Zhu"
 authors: "Xiuchao Wu*, <strong>Pengfei Zhu*</strong>, Jiangjing Lyu‡, Xinguo Liu, Jie Guo, Yanwen Guo, Weiwei Xu, Chengfei Lyu†"
 venue: "IEEE/CVF Conference on Computer Vision and Pattern Recognition"
-paper: https://arxiv.org/abs/2511.18900
+paper: https://openaccess.thecvf.com/content/CVPR2026/papers/Wu_MatMart_Material_Reconstruction_of_3D_Objects_via_Diffusion_CVPR_2026_paper.pdf
 ---
 MatMart adopts a two-stage reconstruction, starting with accurate material prediction from inputs and followed by prior-guided material generation for unobserved views, yielding high-fidelity results. MatMart achieves both material prediction and generation capabilities through end-to-end optimization of a single diffusion model, without relying on additional pre-trained models, thereby exhibiting enhanced stability across various types of objects.
